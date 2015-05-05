@@ -20,6 +20,16 @@
 			))->setName('debugbar.assets.js');
 ```
 
+eg. If you use ACL, these codes may be helpfull:
+
+```
+        $ns = $dispatcher->getNamespaceName();
+        if ($ns=='Snowair\Debugbar\Controllers') {
+            return true;
+        }
+        // Do ACL check logic
+```
+
 ### If you use volt engine, You must register 'volt' service in this way:
 
 ```
