@@ -24,6 +24,7 @@
 
 ```
 $di->set('volt', function($view, $di) {
+    // the first parameter is $view, the second is $di, don't reverse the order!
     // code
 }, true);
 ```
@@ -32,6 +33,8 @@ or
 
 ```
 $di->set('volt', function() use($view, $di) {
+    // I suggest register it in this way!
     // code
 }, true);
 ```
+
