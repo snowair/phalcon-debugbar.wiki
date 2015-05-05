@@ -33,7 +33,7 @@ or
 
 ```
 $di->set('volt', function() use($view, $di) {
-    // I suggest register it in this way!
+    // I suggest you register it in this way!
     // code
 }, true);
 ```
