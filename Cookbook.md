@@ -1,0 +1,37 @@
+1. These routes must not be restricted by any security policy: 
+
+```
+			$router->addGet('/_debugbar/open',array(
+				'namespace'=>'Snowair\Debugbar\Controllers',
+				'controller'=>'\OpenHandler',
+				'action'=>'handle',
+			))->setName('debugbar.openhandler');
+
+			$router->addGet('/_debugbar/assets/stylesheets',array(
+				'namespace'=>'Snowair\Debugbar\Controllers',
+				'controller'=>'Asset',
+				'action'=>'css',
+			))->setName('debugbar.assets.css');
+
+			$router->addGet('/_debugbar/assets/javascript',array(
+				'namespace'=>'Snowair\Debugbar\Controllers',
+				'controller'=>'Asset',
+				'action'=>'js',
+			))->setName('debugbar.assets.js');
+```
+
+2. If you use volt engine, You must register 'volt' service in this way:
+
+```
+$di->set('volt', function($view, $di) {
+    // code
+}, true);
+```
+
+or 
+
+```
+$di->set('volt', function() use($view, $di) {
+    // code
+}, true);
+```
