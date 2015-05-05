@@ -38,3 +38,13 @@ $di->set('volt', function() use($view, $di) {
 }, true);
 ```
 
+or
+
+```
+$di->set('volt', function() use( $di) {
+    $view = $di['view'];
+    // I suggest you register it in this way!
+    // code
+}, true);
+```
+
