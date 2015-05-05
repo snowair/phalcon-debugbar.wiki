@@ -1,4 +1,4 @@
-1. These routes must not be restricted by any security policy: 
+### These routes must not be restricted by any security policy: 
 
 ```
 			$router->addGet('/_debugbar/open',array(
@@ -20,7 +20,7 @@
 			))->setName('debugbar.assets.js');
 ```
 
-2. If you use volt engine, You must register 'volt' service in this way:
+### If you use volt engine, You must register 'volt' service in this way:
 
 ```
 $di->set('volt', function($view, $di) {
