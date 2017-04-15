@@ -1,23 +1,23 @@
 ### These routes must not be restricted by any security policy: 
 
-```
-			$router->addGet('/_debugbar/open',array(
-				'namespace'=>'Snowair\Debugbar\Controllers',
-				'controller'=>'\OpenHandler',
-				'action'=>'handle',
-			))->setName('debugbar.openhandler');
+```php
+$router->addGet('/_debugbar/open',array(
+    'namespace'=>'Snowair\Debugbar\Controllers',
+    'controller'=>'\OpenHandler',
+    'action'=>'handle',
+))->setName('debugbar.openhandler');
 
-			$router->addGet('/_debugbar/assets/stylesheets',array(
-				'namespace'=>'Snowair\Debugbar\Controllers',
-				'controller'=>'Asset',
-				'action'=>'css',
-			))->setName('debugbar.assets.css');
+$router->addGet('/_debugbar/assets/stylesheets',array(
+    'namespace'=>'Snowair\Debugbar\Controllers',
+    'controller'=>'Asset',
+    'action'=>'css',
+))->setName('debugbar.assets.css');
 
-			$router->addGet('/_debugbar/assets/javascript',array(
-				'namespace'=>'Snowair\Debugbar\Controllers',
-				'controller'=>'Asset',
-				'action'=>'js',
-			))->setName('debugbar.assets.js');
+$router->addGet('/_debugbar/assets/javascript',array(
+    'namespace'=>'Snowair\Debugbar\Controllers',
+    'controller'=>'Asset',
+    'action'=>'js',
+))->setName('debugbar.assets.js');
 ```
 
 eg. If you use ACL, these codes may be helpfull:
@@ -57,4 +57,3 @@ $di->set('volt', function() use( $di) {
     // code
 }, true);
 ```
-
